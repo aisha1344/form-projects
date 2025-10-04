@@ -1,0 +1,141 @@
+
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+/* body {
+  height: 1500px;
+  font-family: sans-serif;
+  padding: 40px;
+} */
+/* 
+.playground {
+  position: relative;
+  height: 400px;
+  background-color: #f0f0f0;
+  border: 2px dashed #ccc;
+  padding: 20px;
+  margin-bottom: 100px;
+}
+
+.box {
+  width: 120px;
+  height: 80px;
+  color: white;
+  font-weight: bold;
+  text-align: center;
+  line-height: 80px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+.static {
+  background-color: #3498db;
+  position: static;
+}
+
+.relative {
+  background-color: #2ecc71;
+  position: relative;
+  top: 20px;
+  left: 20px;
+}
+
+.absolute {
+  background-color: #e74c3c;
+  position: absolute;
+  top: 40px;
+  right: 20px;
+}
+
+.fixed {
+  background-color: #9b59b6;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+}
+
+.sticky {
+  background-color: #f39c12;
+  position: sticky;
+  top: 0;
+} */
+
+
+/* our form style */
+.main-con{
+  background-color: rgb(180, 176, 176);
+  height: 100vh;
+  padding-top: 90px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.container{
+  max-width: 50%;
+  margin: auto;
+  background-color: white;
+  height: 60%;
+  padding: 1rem 2rem;
+  /* border-radius: 10px; */
+  border-top-right-radius: 50px;
+  border-bottom-left-radius: 50px;
+  box-shadow: 5px 2px 5px rgb(223, 222, 222);
+}
+
+.image-side{
+  display: inline-block;
+  width:50%;
+  border-right: 2px solid rgb(185, 185, 185);
+  height: 100%;
+  align-items: center;
+}
+.image-side .image{
+  width: 300px;
+  margin-top: 15px;
+}
+.image-side .create{
+  text-align: center;
+  margin-top: 30px;
+  font-size: 18px;
+}
+
+.form-side{
+  display: inline-block;
+  width: 35%;
+  padding:3rem 2rem;
+}
+
+.form-side h3{
+  color: #0d0dc5;
+  margin-bottom: 10px;
+}
+.form-side .input-form label{
+  display: inline-block;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.form-side .input-form input{
+  width: 250px;
+  padding: .5rem .3rem;
+  border: 1px solid rgb(180, 180, 180) ;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+.form-side .remember-me label{
+  display: inline-block;
+  color: #0d0dc5;
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.login-btn{
+  outline: none;
+  border: none;
+  background-color: #1c1cce;
+  color: white;
+  padding: .5rem 2rem;
+  border-radius: 15px;
+  font-size: 17px;
+}

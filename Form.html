@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>form</title>
+  </head>
+  <body>
+    <!-- login  -->
+    <form action="Result.html" method="get">
+      <h2>Login</h2>
+      <!-- username -->
+      <div>
+        <!-- label -->
+        <label for="username">Username</label>
+        <input
+          type="text"
+          id="username"
+          placeholder="UserName"
+          name="username"
+          required
+        />
+      </div>
+      <!-- email -->
+      <div>
+        <label for="email">Email</label>
+        <input type="email" name="email" required placeholder="user@gmail.com" />
+      </div>
+      <!-- password -->
+      <div>
+        <label for="password">Password</label>
+        <input type="password" placeholder="Password" id="password" />
+      </div>
+
+      <!-- age type number -->
+      <div>
+        <label>Age</label>
+        <input type="number" max="150" min="10" step="3" />
+      </div>
+      <!-- date -->
+      <div>
+        <label for="BirthDay">BirthDay</label>
+        <input type="date" name="date" id="BirthDay" />
+      </div>
+      <!-- phone -->
+      <div>
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" />
+      </div>
+      <!-- time -->
+      <div>
+        <label for="time">Time</label>
+        <input type="time" />
+      </div>
+      <!-- checkbox -->
+      <div>
+        <h4>Fav Fruits</h4>
+        <div>
+          <label for="banana">Banana</label>
+          <input type="checkbox" id="banana" name="banana" />
+        </div>
+        <div>
+          <label for="apple">Apple</label>
+          <input type="checkbox" id="apple" name="apple" />
+        </div>
+      </div>
+
+      <!-- radio box -->
+      <div>
+        Gender
+        <div>
+          <label for="male">Male</label>
+          <input type="radio" id="male" name="gender" />
+        </div>
+        <div>
+          <label for="female">Female</label>
+          <input type="radio" id="male" name="gender" />
+        </div>
+      </div>
+      <!-- select -->
+      <label for="">Goboladda </label>
+      <select>
+        <option value="">Banaadir</option>
+        <option value="">Bosaaso</option>
+        <optgroup>
+          <option value="">galmudug</option>
+          <option value="">Burco</option>
+        </optgroup>
+      </select>
+
+      <!-- bio /message -->
+      <textarea placeholder="Bio"></textarea>
+      <!-- file -->
+      <div>
+        <input type="file" />
+      </div>
+      <!-- color -->
+      <div>
+        <label for="">Dooro Midibka aad jeceshay</label>
+        <input type="color" />
+      </div>
+
+      <!-- url -->
+       <div>
+        <label for="">Url</label>
+        <input type="url">
+       </div>
+
+      <!-- submit -->
+
+      <div>
+        <button type="submit">Submit</button>
+        <br />
+        <button type="reset">Reset</button>
+      </div>
+    </form>
+  </body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flexbox</title>
+    <style>
+        .main{
+            display: flex;
+            /* flex-wrap: wrap; */
+            /* flex-direction: column; */
+            justify-content: space-evenly;
+            /* vertical or cross axis */
+            align-items: center;
+            border: 2px solid gray;
+            height: 300px;
+            
+        }
+        #box1{
+            flex-shrink: 0;
+            max-width: 200px;
+        }
+        #box2{
+        }
+
+        .box{
+            width: 100px;
+            border: 1px solid gray;
+            height: 50px;
+            background-color: rgb(238, 217, 190);
+            color: rgb(14, 14, 14);
+            font-size: 18px;
+            width: 150px;
+           display: flex;
+           justify-content: center;
+           align-items: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="box" id="box1">1</div>
+        <div class="box" id="box2">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div> 
+       
+        
+    </div>
+</body>
+</html>

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Positioning Practice</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+      padding: 30px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+      margin-bottom: 40px;
+    }
+
+    .task {
+      background-color: #fff;
+      border: 2px solid #ddd;
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 40px;
+    }
+
+    .task h2 {
+      margin-top: 0;
+      color: #3498db;
+    }
+
+    .description {
+      margin-bottom: 20px;
+      color: #555;
+    }
+
+    .demo {
+      background-color: #eef;
+      padding: 20px;
+      border-radius: 8px;
+      position: relative;
+      min-height: 120px;
+    }
+
+    .blue-box {
+      background-color: #3498db;
+      color: white;
+      padding: 10px;
+      width: 120px;
+      position: relative;
+      top: -40px;
+      left: -40px;
+    }
+
+    .gray-box {
+      background-color: #bdc3c7;
+      padding: 10px;
+      width: 120px;
+      margin-top: 20px;
+    }
+
+    .orange-box {
+      background-color: #f39c12;
+      color: white;
+      padding: 10px;
+      position: sticky;
+      top: 0;
+      width: 100%;
+      z-index: 1;
+    }
+
+    .scroll-area {
+      height: 300px;
+      overflow-y: scroll;
+      background-color: #ecf0f1;
+      padding: 10px;
+    }
+
+    .scroll-area p {
+      margin: 20px 0;
+    }
+
+    .card {
+      background-color: #f1c40f;
+      padding: 20px;
+      position: relative;
+      width: 200px;
+    }
+
+    .label {
+      background-color: #e74c3c;
+      color: white;
+      padding: 5px 10px;
+      position: absolute;
+      top: -10px;
+      right: -10px;
+      border-radius: 4px;
+    }
+
+    .help-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background-color: #2980b9;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .container {
+      position: relative;
+      background-color: #ecf0f1;
+      padding: 20px;
+      height: 150px;
+    }
+
+    .popup {
+      position: absolute;
+      bottom: 10px;
+      right: 10px;
+      background-color: #8e44ad;
+      color: white;
+      padding: 10px;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>CSS Positioning Practice</h1>
+
+  <div class="task">
+    <h2>Task 1: Move the Blue Box</h2>
+    <div class="description">
+      Move the blue box to the top-left corner of the page. After moving it, the gray box should stay in its original place and not move into the empty space.
+    </div>
+    <div class="demo">
+      <div class="blue-box">Move Me</div>
+      <div class="gray-box">Next Box</div>
+    </div>
+  </div>
+
+  <div class="task">
+    <h2>Task 2: Stick the Orange Box</h2>
+    <div class="description">
+      Make the orange box stick to the top of the screen when scrolling. It should scroll normally at first, then stay at the top once it reaches it.
+    </div>
+    <div class="demo scroll-area">
+      <div class="orange-box">Sticky Header</div>
+      <p>Scroll down to see the sticky effect.</p>
+      <p>More content...</p>
+      <p>Even more content...</p>
+      <p>Keep scrolling...</p>
+    </div>
+  </div>
+
+  <div class="task">
+    <h2>Task 3: Float the Red Label</h2>
+    <div class="description">
+      Place the red “SALE” label on the top-right corner of the yellow card. It should slightly hang over the edge, but stay attached to the card.
+    </div>
+    <div class="demo">
+      <div class="card">
+        <span class="label">SALE</span>
+        <p>Product Info</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="task">
+    <h2>Task 4: Fix the Help Button</h2>
+    <div class="description">
+      Make the “Help” button stay in the bottom-right corner of the screen at all times — even when scrolling.
+    </div>
+    <div class="demo">
+      <button class="help-btn">Help</button>
+    </div>
+  </div>
+
+  <div class="task">
+    <h2>Task 5: Place the Popup</h2>
+    <div class="description">
+      Put the purple “Popup” box in the bottom-right corner of its container. It should not affect the layout of other items inside the container.
+    </div>
+    <div class="demo container">
+      <div class="popup">Popup</div>
+    </div>
+  </div>
+
+</body>
+</html>

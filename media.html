@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HTML Media Elements Practice</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #eef2f5;
+      padding: 40px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+
+    .media-wrapper {
+      max-width: 800px;
+      margin: 20px auto;
+      padding: 20px;
+      background-color: #fff;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    video, audio {
+      width: 100%;
+      margin-top: 10px;
+    }
+
+    p {
+      font-size: 14px;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🎥 HTML Media Elements Task</h1>
+
+  <div class="media-wrapper">
+    <h2>Video Section</h2>
+    <video controls autoplay loop muted poster="./assets/n1.jpeg">
+      <source src="./assets/natural.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+      <p><a href="https://www.youtube.com/results?search_query=natural+places+20sec">Download video</a></p>
+    </video>
+  </div>
+
+  <div class="media-wrapper">
+    <h2>Audio Section</h2>
+    <audio controls autoplay loop muted>
+      <source src="./assets/spring-forest-nature-332842.mp3" type="audio/mpeg">
+      Your browser does not support the audio tag.
+      <p><a href="https://pixabay.com/sound-effects/search/nature/">Download audio</a></p>
+    </audio>
+  </div>
+
+</body>
+</html>
